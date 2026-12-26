@@ -47,3 +47,6 @@ footer nav{display:flex;gap:16px;flex-wrap:wrap}
 .points span{width:7px;height:7px;border-radius:50%;background:var(--trait);transition:background .2s,width .2s}
 .points span.actif{background:var(--vert);width:18px;border-radius:4px}
 .accroche .glisser,.glisser{font-size:13px;color:var(--doux);text-align:center}
+/* Icônes des cartes (Font Awesome Free, CC BY 4.0), dans le vert du site. */
+.pastille{width:40px;height:40px;border-radius:12px;background:var(--vert-fonce);color:var(--vert);display:flex;align-items:center;justify-content:center;margin-bottom:4px}
+.pastille .ico{width:20px;height:20px}
