@@ -8,7 +8,7 @@
 <link rel="icon" href="sync64-icone-4b.png"><link rel="apple-touch-icon" href="sync64-icone-4b.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="sync64-v3.css?v=3">
 </head>
 <body>
 <div class="page">
@@ -21,7 +21,7 @@
   <span class="statut">In testing</span>
   <h1>Your real chessboard, connected to your phone.</h1>
   <p>Sync64 is a companion app for electronic chessboards. Play on real pieces, and the phone keeps the clock, the score sheet and the analysis.</p>
-  <div class="galerie"><img src="img/en_1.jpg" width="540" height="960" alt="Play on a real board" loading="eager"><img src="img/en_2.jpg" width="540" height="960" alt="Take on the world on Lichess" loading="eager"><img src="img/en_3.jpg" width="540" height="960" alt="Beat the computer" loading="lazy"><img src="img/en_4.jpg" width="540" height="960" alt="Relive your brilliant moves" loading="lazy"><img src="img/en_5.jpg" width="540" height="960" alt="See how well you played" loading="lazy"></div>
+  <div class="galerie-bloc"><div class="galerie"><img src="img/en_1.jpg" width="540" height="960" alt="Play on a real board" loading="eager"><img src="img/en_2.jpg" width="540" height="960" alt="Take on the world on Lichess" loading="eager"><img src="img/en_3.jpg" width="540" height="960" alt="Beat the computer" loading="lazy"><img src="img/en_4.jpg" width="540" height="960" alt="Relive your brilliant moves" loading="lazy"><img src="img/en_5.jpg" width="540" height="960" alt="See how well you played" loading="lazy"></div><div class="points" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div><p class="glisser">Swipe to see more →</p></div>
 </div>
 
 <section>
@@ -53,5 +53,10 @@
   <span>Chess engine: Stockfish (GPL v3), included as a separate program.</span>
 </footer>
 </div>
+<script>
+(function(){var g=document.querySelector('.galerie');if(!g)return;var p=document.querySelectorAll('.points span');
+function maj(){var i=Math.round(g.scrollLeft/(g.scrollWidth-g.clientWidth||1)*(p.length-1));p.forEach(function(e,k){e.classList.toggle('actif',k===i);});}
+g.addEventListener('scroll',maj,{passive:true});maj();})();
+</script>
 </body>
 </html>
