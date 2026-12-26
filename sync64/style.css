@@ -1,0 +1,40 @@
+/* Sync64 — site de présentation. Un seul thème sombre, celui de l'application. */
+:root{--fond:#0F1115;--surface:#191B21;--carte:#20232B;--trait:#383D48;--texte:#F2F2F2;--doux:#A9ADB8;--vert:#2FD46F;--vert-fonce:#17402A;
+--titre:"Space Grotesk",Inter,system-ui,sans-serif;--corps:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+html{background:var(--fond)}
+body{margin:0;background:var(--fond);color:var(--texte);font:16px/1.6 var(--corps);
+padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.page{max-width:760px;margin:0 auto;padding-block:24px 56px;display:flex;flex-direction:column;gap:40px}
+a{color:var(--vert)}a:hover{color:#86F0B0}a:focus-visible{outline:2px solid var(--vert);outline-offset:2px;border-radius:4px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.marque{display:flex;align-items:center;gap:12px;color:var(--texte);text-decoration:none;font:700 20px var(--titre)}
+.marque img{width:40px;height:40px;border-radius:10px;background:#000}
+.langue{font-size:14px;color:var(--doux)}
+h1,h2,h3{font-family:var(--titre);text-wrap:balance;line-height:1.2;margin:0}
+h1{font-size:clamp(30px,6vw,44px);font-weight:700}
+h2{font-size:22px;font-weight:700}
+h3{font-size:17px;font-weight:600}
+.accroche{display:flex;flex-direction:column;gap:16px}
+.accroche p{margin:0;font-size:18px;color:var(--doux);max-width:60ch}
+.statut{align-self:flex-start;font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--vert);background:var(--vert-fonce);border-radius:999px;padding:4px 12px}
+.damier{display:grid;grid-template-columns:repeat(8,1fr);max-width:100%;width:240px;aspect-ratio:1;border:2px solid var(--trait);border-radius:8px;overflow:hidden}
+.damier span:nth-child(16n+1),.damier span:nth-child(16n+3),.damier span:nth-child(16n+5),.damier span:nth-child(16n+7),
+.damier span:nth-child(16n+10),.damier span:nth-child(16n+12),.damier span:nth-child(16n+14),.damier span:nth-child(16n+16){background:#D9DCE3}
+.damier span{background:#2B2F38}
+.damier span.allume{box-shadow:inset 0 0 0 3px var(--vert)}
+.fonctions{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.fonction{background:var(--carte);border:1px solid var(--trait);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.fonction p{margin:0;color:var(--doux);font-size:15px}
+section{display:flex;flex-direction:column;gap:12px}
+section p,section li{max-width:65ch}
+section p{margin:0}
+ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
+.note{background:var(--surface);border-radius:12px;padding:14px 16px;color:var(--doux);font-size:14px}
+.a-confirmer{background:#4A3A12;color:#FFD98A;border-radius:4px;padding:0 4px}
+footer{border-top:1px solid var(--trait);padding-top:20px;display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--doux)}
+footer nav{display:flex;gap:16px;flex-wrap:wrap}
+.doc{display:flex;flex-direction:column;gap:28px}
+.doc section p,.doc li{color:#DADDE3}
+@media (prefers-reduced-motion:no-preference){.damier span.allume{animation:clignote 2.4s ease-in-out infinite}}
+@keyframes clignote{50%{box-shadow:inset 0 0 0 3px transparent}}
