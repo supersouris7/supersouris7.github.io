@@ -50,3 +50,8 @@ footer nav{display:flex;gap:16px;flex-wrap:wrap}
 /* Icônes des cartes (Font Awesome Free, CC BY 4.0), dans le vert du site. */
 .pastille{width:40px;height:40px;border-radius:12px;background:var(--vert-fonce);color:var(--vert);display:flex;align-items:center;justify-content:center;margin-bottom:4px}
 .pastille .ico{width:20px;height:20px}
+/* 26/12 soir : icône plus petite, sur la ligne du titre (demande du client). */
+.fonction{display:grid;grid-template-columns:auto 1fr;column-gap:10px;row-gap:6px;align-items:center}
+.fonction p{grid-column:1/-1}
+.pastille{width:28px;height:28px;border-radius:8px;margin-bottom:0}
+.pastille .ico{width:14px;height:14px}
