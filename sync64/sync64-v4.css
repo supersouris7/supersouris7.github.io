@@ -60,3 +60,6 @@ footer nav{display:flex;gap:16px;flex-wrap:wrap}
 .fairplay{background:var(--carte);border:1px solid var(--vert);border-radius:14px;padding:16px}
 .fairplay h2{display:flex;align-items:center;gap:10px}
 .fairplay li{color:var(--texte)}
+/* 27/12 : cartes alignées en haut, deux colonnes sur grand écran. */
+.fonctions{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.fonction{align-content:start}
