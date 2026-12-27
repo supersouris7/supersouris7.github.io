@@ -55,3 +55,8 @@ footer nav{display:flex;gap:16px;flex-wrap:wrap}
 .fonction p{grid-column:1/-1}
 .pastille{width:28px;height:28px;border-radius:8px;margin-bottom:0}
 .pastille .ico{width:14px;height:14px}
+
+/* 27/12 : bloc fair-play et sécurité mis en avant. */
+.fairplay{background:var(--carte);border:1px solid var(--vert);border-radius:14px;padding:16px}
+.fairplay h2{display:flex;align-items:center;gap:10px}
+.fairplay li{color:var(--texte)}
