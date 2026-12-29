@@ -1,0 +1,48 @@
+/* Sync64, site : un seul thème sombre, celui de l'application. */
+:root{--bg:#0f1115;--alt:#171a20;--ink:#f2f2f2;--soft:#b3b7c2;--line:#383d48;--green:#2fd672;--deep:#06230f;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--bg);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+img{display:block;width:100%;height:auto}
+h1,h2,h3{font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-weight:700;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.4vw,58px)}h2{font-size:clamp(28px,3.6vw,42px)}h3{font-size:20px}
+p{margin:0;color:var(--soft);max-width:52ch;text-wrap:pretty}
+a{color:var(--green)}a:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:6px}
+.in{max-width:1120px;margin:0 auto;padding-inline:max(20px,env(safe-area-inset-left,0px))}
+.band{padding-block:clamp(52px,7vw,96px)}
+.alt{background:var(--alt)}
+.flush{padding-bottom:0}
+.duo{display:grid;gap:30px;align-items:center}
+.txt{display:grid;gap:16px;justify-items:start}
+.pic{max-width:620px;width:100%;margin-inline:auto}
+header .in{display:flex;align-items:center;justify-content:space-between;padding-block:16px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none;font:700 21px "Space Grotesk",Inter,sans-serif}
+.brand img{width:42px;height:42px;border-radius:11px}
+.lang{display:grid;place-items:center;min-height:44px;padding-inline:8px}
+.hero{padding-block:clamp(16px,3vw,40px) clamp(40px,5vw,72px)}
+.hero p{font-size:19px}
+.btn{display:inline-flex;align-items:center;min-height:54px;padding:0 24px;border-radius:15px;background:var(--green);color:var(--deep);font-weight:700;text-decoration:none;box-shadow:inset 0 2px 0 #8af0b0,0 5px 0 #1c8f49}
+.btn:active{transform:translateY(3px);box-shadow:inset 0 2px 0 #8af0b0,0 2px 0 #1c8f49}
+.st{font-size:15px;color:var(--soft)}
+.ticks{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:11px;font-weight:600}
+.ticks li{display:flex;gap:12px;align-items:center}
+.ticks li::before{content:"";width:12px;height:12px;border-radius:3px;background:var(--green);box-shadow:0 0 10px #2fd672aa;flex:none}
+.pair{display:grid;gap:56px}
+.pair .txt{margin-bottom:26px}
+.fam{background:var(--green);color:var(--deep)}
+.fam p{color:#0b3a1c;max-width:58ch}
+.fam .txt{margin-bottom:28px}
+.fam .pics{display:grid;gap:14px;align-items:center}
+.more{display:grid;gap:26px}
+.more p{margin-top:6px}
+.end{display:grid;gap:40px}
+.end .txt{gap:10px;align-content:start}
+dl{margin:0;display:grid;gap:14px}dt{color:var(--soft);font-size:15px}dd{margin:0;font-weight:600;font-size:19px}
+.end a{display:inline-flex;align-items:center;min-height:44px}
+footer{border-top:1px solid var(--line);padding-block:26px 48px;font-size:14px}
+footer .in{display:grid;gap:10px}footer p{max-width:none}
+@media(min-width:820px){
+.duo{grid-template-columns:1fr 1fr;gap:64px}.duo.rev .txt{order:2}.hero .duo{grid-template-columns:5fr 6fr;gap:36px}
+.pair{grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.fam .pics{grid-template-columns:1fr 1fr;gap:36px}
+.more{grid-template-columns:repeat(3,1fr);gap:44px}.end{grid-template-columns:repeat(3,1fr);gap:44px}}
